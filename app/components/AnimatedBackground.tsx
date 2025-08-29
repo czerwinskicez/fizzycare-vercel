@@ -47,6 +47,9 @@ export default function AnimatedBackground() {
 
     const animate = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
+      // Subtle dark overlay to make the animated background a bit darker
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.15)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
 
       particles.forEach((particle, index) => {
         particle.x += particle.speedX;

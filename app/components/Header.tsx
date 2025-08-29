@@ -1,23 +1,24 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Header() {
   return (
     <header className="bg-transparent absolute top-0 w-full z-40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <div className="w-8 h-8 relative">
-            {/* Nanobubble icon */}
-            <div className="absolute inset-0">
-              <div className="w-6 h-6 border-2 border-white rounded-full opacity-80"></div>
-              <div className="w-4 h-4 border-2 border-white rounded-full absolute top-1 left-1 opacity-60"></div>
-              <div className="w-2 h-2 border border-white rounded-full absolute top-2 left-2 opacity-40"></div>
-            </div>
-          </div>
+        <Link href="/" className="flex items-center gap-3 group">
+          <Image
+            src="/images/logo_150x150.png"
+            alt="Fizzy Care logo"
+            width={32}
+            height={32}
+            className="rounded-md"
+            priority
+          />
           <div className="text-white">
-            <div className="text-xl font-bold">Fizzy Care</div>
+            <div className="text-xl font-bold group-hover:text-cyan-300 transition-colors">Fizzy Care</div>
             <div className="text-xs text-gray-300 -mt-1">Innovation in Every Bubble</div>
           </div>
-        </div>
+        </Link>
         
         <nav className="hidden md:block">
           <ul className="flex items-center gap-8 text-sm font-medium text-gray-300">
