@@ -1,0 +1,189 @@
+{
+  "timestamp": "2025-08-29T12:22:31.742Z",
+  "totalAssets": 35,
+  "categories": {
+    "images": 16,
+    "videos": 0,
+    "styles": 12,
+    "scripts": 7,
+    "fonts": 0,
+    "documents": 0
+  },
+  "assets": [
+    {
+      "name": "style-blocks-advanced-form_ver=3.1.26.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\dist\\style-blocks-advanced-form_ver=3.1.26.css"
+    },
+    {
+      "name": "style-blocks-column_ver=3.1.26.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\dist\\style-blocks-column_ver=3.1.26.css"
+    },
+    {
+      "name": "style-blocks-image_ver=3.1.26.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\dist\\style-blocks-image_ver=3.1.26.css"
+    },
+    {
+      "name": "style-blocks-rowlayout_ver=3.1.26.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\dist\\style-blocks-rowlayout_ver=3.1.26.css"
+    },
+    {
+      "name": "style-blocks-spacer_ver=3.1.26.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\dist\\style-blocks-spacer_ver=3.1.26.css"
+    },
+    {
+      "name": "countUp.min_ver=3.1.26.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\includes\\assets\\js\\countUp.min_ver=3.1.26.js"
+    },
+    {
+      "name": "kb-advanced-form-block.min_ver=3.1.26.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\includes\\assets\\js\\kb-advanced-form-block.min_ver=3.1.26.js"
+    },
+    {
+      "name": "kb-countup.min_ver=3.1.26.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\kadence-blocks\\includes\\assets\\js\\kb-countup.min_ver=3.1.26.js"
+    },
+    {
+      "name": "style_ver=8.0.6.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\newsletter\\style_ver=8.0.6.css"
+    },
+    {
+      "name": "style_ver=6.4.2.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\plugins\\ultimate-blocks\\src\\extensions\\style_ver=6.4.2.css"
+    },
+    {
+      "name": "call-dark.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\themes\\bizboost\\assets\\images\\call-dark.png"
+    },
+    {
+      "name": "call.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\themes\\bizboost\\assets\\images\\call.png"
+    },
+    {
+      "name": "cancel-close.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\themes\\bizboost\\assets\\images\\cancel-close.png"
+    },
+    {
+      "name": "custom_ver=1756464925.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\themes\\bizboost\\assets\\js\\custom_ver=1756464925.js"
+    },
+    {
+      "name": "style_ver=1756464925.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\themes\\bizboost\\style_ver=1756464925.css"
+    },
+    {
+      "name": "Logo-v4-1-e1704554321295-150x150.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2024\\01\\Logo-v4-1-e1704554321295-150x150.png"
+    },
+    {
+      "name": "Logo-v4-1-e1704554321295-300x300.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2024\\01\\Logo-v4-1-e1704554321295-300x300.png"
+    },
+    {
+      "name": "Logo-v4-1-e1704554321295.png",
+      "type": ".png",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2024\\01\\Logo-v4-1-e1704554321295.png"
+    },
+    {
+      "name": "1-1.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\1-1.svg"
+    },
+    {
+      "name": "1.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\1.svg"
+    },
+    {
+      "name": "2-1.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\2-1.svg"
+    },
+    {
+      "name": "2.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\2.svg"
+    },
+    {
+      "name": "6.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\6.svg"
+    },
+    {
+      "name": "7.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\7.svg"
+    },
+    {
+      "name": "Projekt-bez-nazwy-4-1.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\Projekt-bez-nazwy-4-1.svg"
+    },
+    {
+      "name": "Projekt-bez-nazwy-4.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\Projekt-bez-nazwy-4.svg"
+    },
+    {
+      "name": "Projekt-bez-nazwy-5.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\Projekt-bez-nazwy-5.svg"
+    },
+    {
+      "name": "Projekt-bez-nazwy.svg",
+      "type": ".svg",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-content\\uploads\\2025\\01\\Projekt-bez-nazwy.svg"
+    },
+    {
+      "name": "style.min_ver=6.4.2.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\cover\\style.min_ver=6.4.2.css"
+    },
+    {
+      "name": "style.min_ver=6.4.2.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\image\\style.min_ver=6.4.2.css"
+    },
+    {
+      "name": "view.min_ver=32caaf5e7c6834efef4c.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\image\\view.min_ver=32caaf5e7c6834efef4c.js"
+    },
+    {
+      "name": "style.min_ver=6.4.2.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\navigation\\style.min_ver=6.4.2.css"
+    },
+    {
+      "name": "view.min_ver=e3d6f3216904b5b42831.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\navigation\\view.min_ver=e3d6f3216904b5b42831.js"
+    },
+    {
+      "name": "style.min_ver=6.4.2.css",
+      "type": ".css",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\blocks\\social-links\\style.min_ver=6.4.2.css"
+    },
+    {
+      "name": "interactivity.min_ver=6.4.2.js",
+      "type": ".js",
+      "path": "restoration-removing-charming-pre.trycloudflare.com\\wp-includes\\js\\dist\\interactivity.min_ver=6.4.2.js"
+    }
+  ]
+}

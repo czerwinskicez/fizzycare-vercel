@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# downloaded assets (optional - uncomment if you don't want to commit downloaded assets)
+# /public/images/
+# /public/videos/
+# /public/styles/
+# /public/scripts/
+# /public/fonts/
+# /public/documents/
+# DOWNLOADED_ASSETS.json
+
+# temporary scraping directory
+/temp-scraped/
+
+# editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
