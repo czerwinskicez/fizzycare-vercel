@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev --turbopack -p 3100",
     "build": "next build --turbopack",
-    "tunnel": "./cloudflared.exe tunnel --url http://localhost:3100 --no-autoupdate --loglevel info",
+    "tunnel": "cloudflared.exe tunnel --url http://localhost:3100 --no-autoupdate --loglevel info",
     "scrape:assets": "node scripts/scrape-assets.mjs",
     "download:assets": "node scripts/download-assets.mjs",
     "start": "next start",
